@@ -1,0 +1,29 @@
+<nav id="navbar" [class.scrolled]="scrolled">
+  <div class="nav-container">
+    <div class="logo">AT</div>
+    <ul class="nav-links">
+      <li><a href="#home" (click)="closeMenu()">Home</a></li>
+      <li><a href="#about" (click)="closeMenu()">About</a></li>
+      <li><a href="#portfolio" (click)="closeMenu()">Portfolio</a></li>
+      <li><a href="#contact" (click)="closeMenu()">Contact</a></li>
+    </ul>
+    <div
+      class="mobile-menu-toggle"
+      [class.active]="isOpen"
+      (click)="toggleMenu()"
+    >
+      <div class="hamburger"></div>
+      <div class="hamburger"></div>
+      <div class="hamburger"></div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" [class.active]="isOpen">
+  <ul class="mobile-nav-links">
+    <li><a href="#home" (click)="closeMenu()">Home</a></li>
+    <li><a href="#about" (click)="closeMenu()">About</a></li>
+    <li><a href="#portfolio" (click)="closeMenu()">Portfolio</a></li>
+    <li><a href="#contact" (click)="closeMenu()">Contact</a></li>
+  </ul>
+</div>
